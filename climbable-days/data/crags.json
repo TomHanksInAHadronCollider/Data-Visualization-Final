@@ -1,0 +1,12 @@
+[
+  {"id": "smith_rock", "name": "Smith Rock", "state": "OR", "lat": 44.367, "lon": -121.140, "rock": "Volcanic tuff", "rockGroup": "Volcanic / other", "elevationFt": 2900, "wetRockCaution": true, "region": "West"},
+  {"id": "yosemite", "name": "Yosemite Valley", "state": "CA", "lat": 37.734, "lon": -119.637, "rock": "Granite", "rockGroup": "Granite / igneous", "elevationFt": 4000, "wetRockCaution": false, "region": "West"},
+  {"id": "joshua_tree", "name": "Joshua Tree", "state": "CA", "lat": 34.012, "lon": -116.168, "rock": "Quartz monzonite", "rockGroup": "Granite / igneous", "elevationFt": 4200, "wetRockCaution": false, "region": "Desert Southwest"},
+  {"id": "red_rock", "name": "Red Rock Canyon", "state": "NV", "lat": 36.135, "lon": -115.427, "rock": "Aztec sandstone", "rockGroup": "Sandstone", "elevationFt": 4000, "wetRockCaution": true, "region": "Desert Southwest"},
+  {"id": "indian_creek", "name": "Indian Creek", "state": "UT", "lat": 38.030, "lon": -109.540, "rock": "Wingate sandstone", "rockGroup": "Sandstone", "elevationFt": 5000, "wetRockCaution": true, "region": "Desert Southwest"},
+  {"id": "hueco_tanks", "name": "Hueco Tanks", "state": "TX", "lat": 31.925, "lon": -106.044, "rock": "Syenite porphyry", "rockGroup": "Granite / igneous", "elevationFt": 4500, "wetRockCaution": false, "region": "Desert Southwest"},
+  {"id": "red_river_gorge", "name": "Red River Gorge", "state": "KY", "lat": 37.750, "lon": -83.650, "rock": "Sandstone", "rockGroup": "Sandstone", "elevationFt": 1000, "wetRockCaution": true, "region": "East", "labelLeft": true},
+  {"id": "new_river_gorge", "name": "New River Gorge", "state": "WV", "lat": 38.070, "lon": -81.080, "rock": "Nuttall sandstone", "rockGroup": "Sandstone", "elevationFt": 1800, "wetRockCaution": true, "region": "East"},
+  {"id": "gunks", "name": "The Gunks", "state": "NY", "lat": 41.743, "lon": -74.188, "rock": "Quartz conglomerate", "rockGroup": "Volcanic / other", "elevationFt": 1000, "wetRockCaution": false, "region": "East"},
+  {"id": "rumney", "name": "Rumney", "state": "NH", "lat": 43.800, "lon": -71.840, "rock": "Schist", "rockGroup": "Volcanic / other", "elevationFt": 1000, "wetRockCaution": false, "region": "East"}
+]

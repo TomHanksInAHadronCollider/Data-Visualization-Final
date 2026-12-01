@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climbable Days: How many good climbing days do America's classic crags get?</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="viz-root">
+
+  <header class="hero">
+    <p class="eyebrow">A data story</p>
+    <h1>How many good climbing days do America's classic crags get?</h1>
+    <p class="lede">Modeled daily weather at ten famous crags, 1950 to today. Scroll to start.</p>
+  </header>
+
+  <!-- ===== SCROLLYTELLING ===== -->
+  <section id="scrolly">
+    <!-- Sticky graphic: stays on screen while the text steps scroll past -->
+    <figure class="sticky">
+      <div id="map-vis"></div>
+
+      <!-- Info panel, filled in by js/panel.js when a crag is clicked -->
+      <aside id="crag-panel" class="panel hidden" aria-live="polite">
+        <button id="panel-close" class="panel-close" aria-label="Close">&times;</button>
+        <div id="panel-content"></div>
+      </aside>
+
+      <div id="map-tooltip" class="tooltip hidden"></div>
+    </figure>
+
+    <!-- Text steps. data-step must match a case in MapVis.goToStep() -->
+    <article class="steps">
+      <div class="step" data-step="0">
+        <p><strong>Planning a climbing trip is a bet.</strong> You pick a crag and a week months ahead and hope the weather cooperates.</p>
+      </div>
+      <div class="step" data-step="1">
+        <p>This story follows <strong>ten classic crags</strong>, from Oregon's high desert to the Appalachians.</p>
+      </div>
+      <div class="step" data-step="2">
+        <p>Take <strong>Smith Rock</strong>. In January 2020, 10 of 31 days had a high of 40–65°F and under 0.04 in of rain.</p>
+        <p class="note">The outlined cell holds January 2020. Its exact count is under the grid.</p>
+      </div>
+      <div class="step" data-step="3">
+        <p>Now tighten the rain limit to <strong>0.01 in</strong>. Watch the grid get lighter.</p>
+        <p>Same crag, same month, but fewer good days, just from how strict you are about rain.</p>
+      </div>
+      <div class="step" data-step="4">
+        <p><strong>Joshua Tree</strong> is a desert crag. Look at which months are dark.</p>
+        <p class="note">Each row is a decade, each column a month. Darker means more good days.</p>
+      </div>
+      <div class="step" data-step="5">
+        <p>Now <strong>Rumney</strong>, New Hampshire. Its good months fall somewhere else entirely.</p>
+      </div>
+      <div class="step" data-step="6">
+        <p>Rock type matters too. <strong>Sandstone</strong> is weak when wet, so climbers wait a day or two after rain.</p>
+        <p>At Red River Gorge, requiring 2 dry days first removes good days across the year.</p>
+        <p class="note">Map colors show each crag's rock group.</p>
+      </div>
+      <div class="step" data-step="7">
+        <p><strong>Your turn.</strong> Click any crag, set your own rule, and find your best month.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="after">
+    <h2>About the data</h2>
+    <p>Weather is modeled (ERA5 reanalysis via Open-Meteo), not station readings, and represents a grid cell near each crag. Crag locations come from OpenBeta.</p>
+  </section>
+</div>
+
+<!-- Libraries (vendored locally so the site works offline and on GitHub Pages) -->
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script src="lib/scrollama.min.js"></script>
+
+<!-- Project code. Order matters: helpers first, main.js last -->
+<script src="js/rule.js"></script>
+<script src="js/mapVis.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
